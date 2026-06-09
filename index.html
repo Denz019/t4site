@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+
+  <link rel="icon" type="image/png" href="img/fav.png">
+
+  <title>Game Winner</title>
+</head>
+
+<body id="frontpage">
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <div class="logo">
+        <a href="index.html">GAME WINNER</a>
+      </div>
+
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+
+      <button id="darkmode">Dark mode</button>
+
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <section>
+      <h1>Game Winner</h1>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti aspernatur, non dolore dolorem dolorum unde
+        error numquam enim alias accusantium dignissimos quo est ratione, sed similique, consequuntur aut reprehenderit
+        tenetur.</p>
+
+    </section>
+    <!-- CONTENT -->
+    <section class="content-wrapper">
+
+      <!-- VENSTRE SIDE -->
+      <div class="main-content">
+
+        <!-- CARD 1 -->
+        <article class="card">
+          <img src="figurtilopg2.svg" alt="Spiller">
+
+          <div class="card-text">
+            <h3>3 SEKUNDER TIL AT VINDE</h3>
+            <p>
+              Forestil dig det her: Der er 3 sekunder tilbage. Du får bolden.
+              Det er nu. Publikum holder vejret.
+            </p>
+
+            <ul>
+              <li>Drible</li>
+              <li>Skyde</li>
+              <li>Aflevere</li>
+            </ul>
+
+            <button popovertarget="popover1">Læs mere</button>
+
+            <div id="popover1" popover>
+              <h3>Din beslutning</h3>
+              <p>Du har kun få sekunder – dit valg afgør kampen. Tænk hurtigt og stol på dine evner.</p>
+              <button popovertarget="popover1">Luk</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="card">
+          <img src="imgs/2.png" alt="Spillere">
+
+          <div class="card-text">
+            <h3>STEPHEN CURRY ÆNDREDE SPILLET</h3>
+            <p>
+              I moderne basketball er hurtighed blevet afgørende – og ingen
+              eksemplificerer det bedre end Curry.
+            </p>
+
+            <button popovertarget="popover2">Læs mere</button>
+
+            <div id="popover2" popover>
+              <h3>Moderne spil</h3>
+              <p>Tempo, spacing og skud fra distancen har ændret spillet markant.</p>
+              <button popovertarget="popover2">Luk</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <h2>NYHEDER</h2>
+
+        <!-- NEWS 1 -->
+        <article class="news-card">
+          <img src="imgs/1.png" alt="Jordan">
+          <h4>HVAD VI KAN LÆRE AF MICHAEL JORDAN</h4>
+          <p>Hvad gjorde ham til en legende?</p>
+
+          <button popovertarget="popover3">Læs mere</button>
+
+          <div id="popover3" popover>
+            <p>Fokus, vilje og evnen til at præstere under pres gjorde forskellen.</p>
+            <button popovertarget="popover3">Luk</button>
+          </div>
+        </article>
+
+        <!-- NEWS 2 -->
+        <article class="news-card">
+          <img src="imgs/3.png" alt="Team">
+          <h4>ER TEAMWORK LIG MED DREAMWORK?</h4>
+          <p>Kan et hold vinde uden samarbejde?</p>
+
+          <button popovertarget="popover4">Læs mere</button>
+
+          <div id="popover4" popover>
+            <p>Selv de bedste spillere er afhængige af holdet omkring dem.</p>
+            <button popovertarget="popover4">Luk</button>
+          </div>
+        </article>
+
+        <!-- NEWS 3 -->
+        <article class="news-card">
+          <img src="imgs/4.png" alt="Lebron">
+          <h4>LEBRON TAGER BESLUTNINGEN</h4>
+          <p>Hvad gør en spiller clutch?</p>
+
+          <button popovertarget="popover5">Læs mere</button>
+
+          <div id="popover5" popover>
+            <p>Overblik og erfaring gør forskellen i de afgørende øjeblikke.</p>
+            <img src="imgs/4.png" alt="b4">
+            <button popovertarget="popover5">Luk</button>
+          </div>
+        </article>
+
+      </aside>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <nav>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script src="js/darkmode.js"></script>
+
+</body>
+
+</html>
